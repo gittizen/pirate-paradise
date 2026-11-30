@@ -2,7 +2,7 @@
 AppId={{A7B3E1C4-6D28-4F0A-9C55-1E8A4B7D02F6}
 AppName=Pirate Paradise
 AppVersion=0.0.8
-AppPublisher=Filip
+AppPublisher=Pirate Paradise
 DefaultDirName={autopf}\Pirate Paradise
 DefaultGroupName=Pirate Paradise
 DisableProgramGroupPage=yes

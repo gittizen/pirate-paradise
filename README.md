@@ -1,89 +1,88 @@
 # Pirate Paradise
 
-Windows aplikace pro stahování a úpravu médií a hlídání herních slev.  
-Jeden program, **rozšiřitelný módy (mods)** — každý mód funguje **sám** nebo **spolu** v jednom okně.
+Windows desktop app for downloading and tagging media, plus optional game-deal alerts.  
+One host process, **modular extensions** — each mod runs **alone** or **together** in the same window.
 
 | | |
 |---|---|
 | **Host** | Pirate Paradise |
 | **Multimedia mod** | v0.0.8 |
 | **Game mod** | v0.0.3 |
-| **Platforma** | Windows 10+ |
-| **Jazyk** | čeština / angličtina |
+| **Platform** | Windows 10+ |
+| **UI languages** | English / Czech |
 
 ---
 
-## Jak to funguje
+## How it works
 
-Pirate Paradise je **host** (obal). Do něj se zapínají módy:
+Pirate Paradise is a **host**. Features ship as mods you can enable or disable:
 
-| Mód | Co dělá | Samostatně | Dohromady |
-|-----|---------|------------|-----------|
-| **Multimedia** | Stahování (YouTube aj.), formáty, odšumění, hlasitost, lokální štítky, převody | ano (`spustit.bat` / plná aplikace) | ano |
-| **Game** | Hry ve slevě (Steam, Epic, GOG, Rockstar, Battle.net…), sledované, toast oznámení | ano (`spustit-deals.bat` / `--mode deals`) | ano |
+| Mod | Role | Standalone | Combined |
+|-----|------|------------|----------|
+| **Multimedia** | Download (yt-dlp), formats, denoise / loudness, local tags & convert | Yes (`spustit.bat` / full app) | Yes |
+| **Game** | Sale watchers (Steam, Epic, GOG, Rockstar, Battle.net…), watchlist, Windows toasts | Yes (`spustit-deals.bat` / `--mode deals`) | Yes |
 
-V **Nastavení aplikace** můžeš módy zapnout nebo vypnout.  
-Oba módy běží jako **rozšíření jednoho programu**, ne jako dvě oddělené aplikace — sdílí vzhled, jazyk a okno.
+Mods are **extensions of one program**, not separate apps. They share theme, language, and the main window.
 
 ```text
 Pirate Paradise (host)
-├── Multimedia mod  →  Stáhnout, Lokální média
-└── Game mod        →  Hry ve slevě, Nastavení her
+├── Multimedia mod  →  Download, Local media
+└── Game mod        →  Games on sale, Game settings
 ```
 
 ---
 
-## Instalace / stažení
+## Install / download
 
-### Windows instalátor (doporučeno)
+### Windows installer (recommended)
 
-1. Otevři [**Releases**](https://github.com/gittizen/pirate-paradise/releases)
-2. Stáhni `PirateParadise-*-setup.exe`
-3. Spusť instalátor (nevyžaduje admin — instaluje do uživatelského profilu)
+1. Open [**Releases**](https://github.com/gittizen/pirate-paradise/releases)
+2. Download `PirateParadise-*-setup.exe`
+3. Run the installer (no admin required — installs under the user profile)
 
-Po instalaci vzniknou zástupci:
+Shortcuts created:
 
-- **Pirate Paradise** — plná aplikace (oba módy podle nastavení)
-- **Pirate Paradise — Game** — jen herní mód (`--mode deals`)
+- **Pirate Paradise** — full app (mods per App settings)
+- **Pirate Paradise — Game** — Game mod only (`--mode deals`)
 
-### Ze zdrojového kódu
+### From source
 
-1. Nainstaluj [Python 3](https://www.python.org/downloads/)
-2. Stáhni nebo naklonuj tento repozitář
-3. Spusť `spustit.bat` (Multimedia + host) nebo `spustit-deals.bat` (jen Game)
+1. Install [Python 3](https://www.python.org/downloads/)
+2. Clone this repository
+3. Run `spustit.bat` (host + Multimedia) or `spustit-deals.bat` (Game only)
 
 ```bat
 spustit.bat
 spustit-deals.bat
 ```
 
-Potřebné knihovny se doinstalují z `requirements.txt`. Pro převody zvuku/videa je potřeba **ffmpeg** (`winget install Gyan.FFmpeg`).
+Dependencies install from `requirements.txt`. Audio/video conversion needs **ffmpeg** (`winget install Gyan.FFmpeg`).
 
 ---
 
 ## Multimedia mod
 
-- Stahování skladeb / alb / audioknih (yt-dlp)
-- Formáty: MP3, beze změny (s detaily kodeku), MP4 720p/1080p, MKV…
-- **Srovnat hlasitost**, **Odšumit**, gain
-- Fronta stahování, obaly, štítky
-- **Lokální média** — úprava tagů a stejné úpravy zvuku
+- Download tracks / albums / audiobooks (yt-dlp)
+- Formats: MP3, unchanged source (codec details), MP4 720p/1080p, MKV…
+- Loudness match, denoise, gain
+- Download queue, covers, tags
+- **Local media** — retag files and apply the same audio processing
 
 ## Game mod
 
-- Slevy a sledované hry (Steam, Epic, GOG, Rockstar, Ubisoft/Amazon best-effort, Battle.net katalog)
-- Filtry, plánovaná oznámení (Windows toast)
-- DLC pod sledovanými hrami (volitelně)
+- Deals & watchlist (Steam, Epic, GOG, Rockstar; Ubisoft/Amazon best-effort; Battle.net catalog)
+- Filters and scheduled Windows toast alerts
+- Optional DLC / expansions under watched titles
 
 ---
 
-## Verze
+## Versions
 
-Přehled změn: [CHANGELOG.md](CHANGELOG.md)  
-Stažení starších i aktuálních buildů: [Releases](https://github.com/gittizen/pirate-paradise/releases)
+Changelog: [CHANGELOG.md](CHANGELOG.md)  
+Binaries (current and older): [Releases](https://github.com/gittizen/pirate-paradise/releases)
 
 ---
 
-## Licence / autor
+## License
 
-Soukromý studentský projekt — Filip.
+See [LICENSE](LICENSE). Built as a personal Windows tooling project — focused on useful workflows and clean UX.
