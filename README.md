@@ -37,7 +37,7 @@ Pirate Paradise (host)
 
 ### Windows instalátor (doporučeno)
 
-1. Otevři [**Releases**](../../releases)
+1. Otevři [**Releases**](https://github.com/gittizen/pirate-paradise/releases)
 2. Stáhni `PirateParadise-*-setup.exe`
 3. Spusť instalátor (nevyžaduje admin — instaluje do uživatelského profilu)
 
@@ -80,7 +80,7 @@ Potřebné knihovny se doinstalují z `requirements.txt`. Pro převody zvuku/vid
 ## Verze
 
 Přehled změn: [CHANGELOG.md](CHANGELOG.md)  
-Stažení starších i aktuálních buildů: [Releases](../../releases)
+Stažení starších i aktuálních buildů: [Releases](https://github.com/gittizen/pirate-paradise/releases)
 
 ---
 
