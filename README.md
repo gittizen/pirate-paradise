@@ -1,6 +1,7 @@
 # Pirate Paradise
 
-Windows desktop app for downloading and tagging media, plus optional game-deal alerts.  
+How the app works:
+There are 2 mods right now. One for gamers, second for multimedia.
 One host process, **modular extensions** — each mod runs **alone** or **together** in the same window.
 
 | | |
